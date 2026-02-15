@@ -26,4 +26,5 @@ Make sure to enable **Less Secure Apps** or **App Passwords** in Gmail to use SM
 [Click here to watch the demo video](https://drive.google.com/file/d/1Mbup_4uWJNJFmxlwL8GmeAoZHUlhpI4z/view?usp=drive_link)
 
 ## 👨‍🎓 Built by
-Akshay S – [LinkedIn](https://www.linkedin.com/in/akshay-s-962494354/)
+Sujan G E – [LinkedIn](https://www.linkedin.com/in/sujan-g-e-946b5b355/)
+
